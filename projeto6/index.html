@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Byte Burguer - Pedidos</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<body>
+    <header>
+        <h1>Byte Burguer</h1>
+        <p>Registro de pedidos</p>
+    </header>
+    <main>
+        <section class ="formulário">
+            <h2>Novo Pedido</h2>
+            <form id="form-pedido">
+                <label for="nome">Nome do Cliente:</label>
+                <input type="text" id="nome" name="nome">
+                <label for="pedido">Pedido:</label>
+                <input type="text" id="pedido" name="pedido">
+                <label for="telefone">Telefone:</label>
+                <input type="text" id="telefone" name="telefone">
+                <label for="lanche">Lanche:</label>
+                <select id="lanche" name="lanche">
+                    <option value="" data-preco="0">Selecione um lanche</option>
+                    <option value="X-Burguer" data-preco="10.00">X-Burguer</option>
+                    <option value="X-Salada" data-preco="12.00">X-Salada</option>
+                    <option value="X-Bacon" data-preco="15.00">X-Bacon</option>
+                </select>
+                <fieldset
+>
+                    <legend>Tamanhos:</legend>
+                    <label>
+                        <input type ="radio" name="tamanho" value="pequeno" data-preco="0">
+                        <label for ="pequeno">P(+R$ 5)</label>
+                        <input type ="radio" name="tamanho" value="medio" data-preco="2.00">
+                        <label for ="medio">M(+R$ 8)</label>
+                        <input type ="radio" name="tamanho" value="grande" data-preco="4.00">
+                        <label for ="grande">G(+R$ 12)</label>
+                    </label>
+                </fieldset>
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" name="quantidade" min="1" max="10" value="1">
+                <fieldset>
+                    <legend>Adicionais:</legend>
+                    <label>
+                        <input type="checkbox" name="adicionais" value="bacon" data-preco="4">
+                        Bacon (+R$ 2)
+                    </label>
+                    <label>
+                        <input type="checkbox" name="adicionais" value="frango" data-preco="4">
+                        Frango (+R$ 2)
+                    </label>
+                    <label>
+                        <input type="checkbox" name="adicionais" value="ovo" data-preco="4">
+                        Ovo (+R$ 2)
+                    </label>
+                </fieldset>
+
+
+
+    </main>
+</body>
+</html>
