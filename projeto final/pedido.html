@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu Pedido — Doll Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="janela-navegador">
+
+    <header class="cabecalho">
+      <div class="barra-navegador">
+        <div class="botoes-janela" aria-hidden="true">
+          <span class="ponto ponto-rosa"></span>
+          <span class="ponto ponto-lilas"></span>
+          <span class="ponto ponto-creme"></span>
+        </div>
+
+        <div class="controles-navegador" aria-hidden="true">
+          <span>&#9664;</span>
+          <span>&#9654;</span>
+          <span>&#8635;</span>
+        </div>
+
+        <div class="barra-endereco" aria-label="Endereço do site">
+          <span class="icone-cadeado" aria-hidden="true">&#10047;</span>
+          <span>Vintage Doll Boutique</span>
+        </div>
+      </div>
+
+      <div class="area-placa">
+        <div class="placa-ornamental">
+          <span class="detalhe-laco" aria-hidden="true">&#10023; &#9825; &#10023;</span>
+          <h1 class="titulo-marca">Doll Club</h1>
+          <p class="subtitulo-marca">Vintage Boutique &amp; Atelier</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="barra-voltar">
+      <a href="catalogo.html" class="btn-voltar">
+        &larr; voltar à coleção
+      </a>
+    </div>
+
+    <main class="area-principal">
+
+      <!-- ========== Coluna da esquerda q o pedido do cliente ========== -->
+      <section id="secao-pedido" class="painel-vitoriano coluna-formulario" aria-labelledby="titulo-formulario">
+        <div class="topo-painel">
+          <h2 id="titulo-formulario" class="titulo-secao">Seu pedido &#9825;</h2>
+          <span class="ornamento-titulo" aria-hidden="true">&#10022; &#9986; &#10022;</span>
+        </div>
+
+        <form id="form-pedido" class="formulario-pedido" novalidate>
+
+          <div class="grupo-campo" data-campo="nome">
+            <label for="nome-cliente" class="rotulo-campo">
+              Nome do cliente <span class="obrigatorio" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="nome-cliente"
+              name="nome"
+              class="campo-entrada"
+              placeholder="Ex.: Clara Monteiro"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="grupo-campo" data-campo="telefone">
+            <label for="telefone-cliente" class="rotulo-campo">
+              Telefone <span class="texto-opcional">(opcional)</span>
+            </label>
+            <input
+              type="tel"
+              id="telefone-cliente"
+              name="telefone"
+              class="campo-entrada"
+              placeholder="(xx) xxxxx-xxxx"
+              maxlength="15"
+              autocomplete="tel"
+            >
+          </div>
+
+          <div class="grupo-campo" data-campo="peca">
+            <label for="peca-desejada" class="rotulo-campo">
+              Peça desejada <span class="obrigatorio" aria-hidden="true">*</span>
+            </label>
+            <select id="peca-desejada" name="peca" class="campo-entrada" required>
+              <option value="" data-preco="0">Selecione uma peça da coleção...</option>
+              <option value="Top Corset Estrelado" data-preco="89.90">Top Corset Estrelado — R$ 89,90</option>
+              <option value="Saia Gata Floral" data-preco="110.00">Saia Gata Floral — R$ 110,00</option>
+              <option value="Vestido Cetim" data-preco="165.00">Vestido Cetim — R$ 165,00</option>
+              <option value="Jorts Sereia" data-preco="140.00">Jorts Sereia — R$ 140,00</option>
+              <option value="Calça Jeans Vintage" data-preco="135.00">Calça Jeans Vintage — R$ 135,00</option>
+              <option value="Camisa Encanto Gótico" data-preco="200.00">Camisa Encanto Gótico — R$ 200,00</option>
+            </select>
+          </div>
+
+          <fieldset class="grupo-campo grupo-fieldset" data-campo="tamanho" id="grupo-tamanho">
+            <legend class="rotulo-campo">
+              Tamanho <span class="obrigatorio" aria-hidden="true">*</span>
+            </legend>
+            <div class="opcoes-tamanho">
+              <label class="opcao-pilula">
+                <input type="radio" name="tamanho" value="PP" data-preco="2">
+                <span>PP <small>(+R$ 2)</small></span>
+              </label>
+              <label class="opcao-pilula">
+                <input type="radio" name="tamanho" value="P" data-preco="3">
+                <span>P <small>(+R$ 3)</small></span>
+              </label>
+              <label class="opcao-pilula">
+                <input type="radio" name="tamanho" value="M" data-preco="5">
+                <span>M <small>(+R$ 5)</small></span>
+              </label>
+              <label class="opcao-pilula">
+                <input type="radio" name="tamanho" value="G" data-preco="10">
+                <span>G <small>(+R$ 10)</small></span>
+              </label>
+              <label class="opcao-pilula">
+                <input type="radio" name="tamanho" value="GG" data-preco="15">
+                <span>GG <small>(+R$ 15)</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="linha-dupla">
+            <div class="grupo-campo" data-campo="quantidade">
+              <label for="quantidade-pecas" class="rotulo-campo">
+                Quantidade <span class="obrigatorio" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="number"
+                id="quantidade-pecas"
+                name="quantidade"
+                class="campo-entrada"
+                min="1"
+                max="10"
+                step="1"
+                value="1"
+                required
+              >
+            </div>
+
+            <div class="grupo-campo" data-campo="perfurmacao">
+              <div class="cabecalho-range">
+                <label for="nivel-perfumacao" class="rotulo-campo">
+                  Nível de perfumação
+                </label>
+                <span class="badge-range">
+                  Nível: <strong id="valor-perfumacao">0</strong>/5
+                </span>
+              </div>
+              <input
+                type="range"
+                id="nivel-perfumacao"
+                name="perfumacao"
+                class="campo-range"
+                min="0"
+                max="5"
+                step="1"
+                value="0"
+              >
+              <div class="escala-range" aria-hidden="true">
+                <span>0 (Sem perfume)</span>
+                <span>1 (Suave)</span>
+                <span>2 (Moderado)</span>
+                <span>3 (Marcante)</span>
+                <span>4 (Intenso)</span>
+                <span>5 (Bem marcante)</span>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="grupo-campo grupo-fieldset" data-campo="adicionais">
+            <legend class="rotulo-campo">
+              Adicionais opcionais <span class="texto-opcional">(laços &amp; mimos)</span>
+            </legend>
+            <div class="lista-checkbox">
+              <label class="item-checkbox">
+                <input type="checkbox" name="adicionais" value="Embalagem para presente" data-preco="5">
+                <span>Embalagem para presente <strong>(+ R$ 5,00)</strong></span>
+              </label>
+              <label class="item-checkbox">
+                <input type="checkbox" name="adicionais" value="Sacola personalizada" data-preco="3">
+                <span>Sacola personalizada <strong>(+ R$ 3,00)</strong></span>
+              </label>
+              <label class="item-checkbox">
+                <input type="checkbox" name="adicionais" value="Cartão com mensagem" data-preco="2">
+                <span>Cartão com mensagem <strong>(+ R$ 2,00)</strong></span>
+              </label>
+              <label class="item-checkbox">
+                <input type="checkbox" name="adicionais" value="Adesivos decorativos" data-preco="2">
+                <span>Adesivos decorativos <strong>(+ R$ 2,00)</strong></span>
+              </label>
+              <label class="item-checkbox">
+                <input type="checkbox" name="adicionais" value="Chaveiros encaixotados" data-preco="4">
+                <span>Chaveiros encaixotados <strong>(+ R$ 4,00)</strong></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-campo grupo-fieldset" data-campo="entrega" id="grupo-entrega">
+            <legend class="rotulo-campo">
+              Modalidade de entrega <span class="obrigatorio" aria-hidden="true">*</span>
+            </legend>
+            <div class="opcoes-entrega">
+              <label class="item-radio">
+                <input type="radio" name="entrega" value="Retirada na loja">
+                <span>Retirada na loja</span>
+              </label>
+              <label class="item-radio">
+                <input type="radio" name="entrega" value="Entrega (via motoboy)">
+                <span>Entrega (via motoboy)</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="grupo-campo" data-campo="horario">
+            <label for="horario-pedido" class="rotulo-campo">
+              Horário de retirada ou entrega <span class="obrigatorio" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="time"
+              id="horario-pedido"
+              name="horario"
+              class="campo-entrada"
+              required
+            >
+          </div>
+
+          <div class="grupo-campo" data-campo="observacoes">
+            <label for="observacoes-pedido" class="rotulo-campo">
+              Observações <span class="texto-opcional">(opcional)</span>
+            </label>
+            <textarea
+              id="observacoes-pedido"
+              name="observacoes"
+              class="campo-entrada campo-textarea"
+              rows="3"
+              placeholder="Ex.: Preferência de cor de laço, dedicatória para o cartão ou medidas extras..."
+            ></textarea>
+          </div>
+
+          <button type="submit" id="btn-finalizar" class="btn-principal">
+            Finalizar pedido &#9825;
+          </button>
+        </form>
+      </section>
+
+      <!--quadro q ttem ''seus pedidos'' -->
+      <section id="secao-pedidos" class="painel-vitoriano coluna-pedidos" aria-labelledby="titulo-pedidos">
+        <div class="topo-painel">
+          <h2 id="titulo-pedidos" class="titulo-secao">Seus pedidos</h2>
+          <span class="ornamento-titulo" aria-hidden="true">&#10023; &#9825; &#10023;</span>
+        </div>
+
+        <div class="area-busca">
+          <label for="busca-pedidos" class="sr-only">Buscar pedido por nome da cliente</label>
+          <input
+            type="search"
+            id="busca-pedidos"
+            class="campo-entrada campo-busca"
+            placeholder="Buscar pedido por nome da cliente..."
+            autocomplete="off"
+          >
+        </div>
+
+        <p id="mensagem-vazia" class="mensagem-estado">
+          Sua lista de pedidos está vazia.
+        </p>
+
+        <p id="mensagem-sem-resultados" class="mensagem-estado oculto">
+          Nenhum pedido encontrado para esse nome.
+        </p>
+
+        <div id="lista-pedidos" class="lista-pedidos" aria-live="polite"></div>
+
+        <div class="painel-resumo">
+          <div class="linha-resumo">
+            <span>Total de pedidos</span>
+            <strong id="total-pedidos">0</strong>
+          </div>
+          <div class="linha-resumo linha-destaque">
+            <span>Valor total:</span>
+            <strong id="valor-total-geral">R$ 0,00</strong>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="rodape" class="rodape">
+      <p>Desenvolvido por Andressa e Vitória &#9825;</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
